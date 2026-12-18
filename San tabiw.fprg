@@ -4,24 +4,32 @@
         <attribute name="name" value="San tabiw"/>
         <attribute name="authors" value="8Taq"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 03:20:19 "/>
+        <attribute name="saved" value="2026-12-18 03:33:31 "/>
         <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjEyOjA1ICI7MjMxNg=="/>
-        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjIwOjE5ICI7MTsyNDI4"/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjMzOjMxICI7MjsyNDI5"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="jasirinSan, san" type="Integer" array="False" size=""/>
-            <assign variable="JasirinSan" expression="67"/>
+            <declare name="jasirin, san, urinis" type="Integer" array="False" size=""/>
+            <assign variable="urinis" expression="1"/>
+            <assign variable="Jasirin" expression="100"/>
+            <output expression="&quot;Sandi tap (1-100): &quot;" newline="True"/>
             <input variable="san"/>
-            <if expression="JasirinSan==san">
-                <then>
-                    <output expression="&quot;duris taptin'&quot;" newline="True"/>
-                </then>
-                <else>
-                    <output expression="&quot;taba almadin',jasirin san:&quot;&amp; JasirinSan" newline="True"/>
-                </else>
-            </if>
+            <while expression="san != jasirin">
+                <if expression="san&lt;jasirin">
+                    <then>
+                        <output expression="&quot;ulkenirek san ayt!&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;kishirek san ayt!&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;Sandi tap (1-100): &quot;" newline="True"/>
+                <input variable="san"/>
+                <assign variable="urinis" expression="urinis+1"/>
+            </while>
+            <output expression="&quot;si&quot;" newline="True"/>
         </body>
     </function>
 </flowgorithm>
